@@ -1,0 +1,15 @@
+{
+  "name": "textfile-generator",
+  "version": "1.0.0",
+  "description": "A simple Node.js script to generate text files of specified size.",
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "generate-files.js",
+  "imports": {
+    "#modules/*": "./modules/*"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
